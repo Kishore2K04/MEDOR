@@ -1,0 +1,178 @@
+[
+    {
+        "test_name": "Haemoglobin",
+        "value": "15",
+        "unit": "g/dL",
+        "reference_range": "13 - 17",
+        "flag": "Normal",
+        "explanation": "This value is within the provided reference range."
+    },
+    {
+        "test_name": "Total Leucocyte Count",
+        "value": "5000",
+        "unit": "/cumm",
+        "reference_range": "4000 - 10000",
+        "flag": "Normal",
+        "explanation": "This value is within the provided reference range."
+    },
+    {
+        "test_name": "Neutrophils",
+        "value": "50",
+        "unit": "%",
+        "reference_range": "40 - 80",
+        "flag": "Normal",
+        "explanation": "This value is within the provided reference range."
+    },
+    {
+        "test_name": "Lymphocytes",
+        "value": "40",
+        "unit": "%",
+        "reference_range": "20 - 40",
+        "flag": "Normal",
+        "explanation": "This value is within the provided reference range."
+    },
+    {
+        "test_name": "Eosinophils",
+        "value": "1",
+        "unit": "%",
+        "reference_range": "1 - 6",
+        "flag": "Normal",
+        "explanation": "This value is within the provided reference range."
+    },
+    {
+        "test_name": "Monocytes",
+        "value": "9",
+        "unit": "%",
+        "reference_range": "2 - 10",
+        "flag": "Normal",
+        "explanation": "This value is within the provided reference range."
+    },
+    {
+        "test_name": "Basophils",
+        "value": "0.00",
+        "unit": "%",
+        "reference_range": "0 - 1",
+        "flag": "Normal",
+        "explanation": "This value is within the provided reference range."
+    },
+    {
+        "test_name": "Absolute Neutrophils",
+        "value": "2500.00",
+        "unit": "/cumm",
+        "reference_range": "2000 - 7000",
+        "flag": "Normal",
+        "explanation": "This value is within the provided reference range."
+    },
+    {
+        "test_name": "Absolute Lymphocytes",
+        "value": "2000.00",
+        "unit": "/cumm",
+        "reference_range": "1000 - 3000",
+        "flag": "Normal",
+        "explanation": "This value is within the provided reference range."
+    },
+    {
+        "test_name": "Absolute Eosinophils",
+        "value": "50.00",
+        "unit": "/cumm",
+        "reference_range": "20 - 500",
+        "flag": "Normal",
+        "explanation": "This value is within the provided reference range."
+    },
+    {
+        "test_name": "Absolute Monocytes",
+        "value": "450.00",
+        "unit": "/cumm",
+        "reference_range": "200 - 1000",
+        "flag": "Normal",
+        "explanation": "This value is within the provided reference range."
+    },
+    {
+        "test_name": "RBC Count",
+        "value": "5",
+        "unit": "Mil-cumm",
+        "reference_range": "4.5 - 5.5",
+        "flag": "Normal",
+        "explanation": "This value is within the provided reference range."
+    },
+    {
+        "test_name": "MCV",
+        "value": "80.00",
+        "unit": "fL",
+        "reference_range": "81 - 101",
+        "flag": "Low",
+        "explanation": "**MCV Test Result Explanation**\n\n1. **What it measures**: The MCV (Mean Corpuscular Volume) test measures the average size of red blood cells in your body.\n2. **Value status**: Your MCV value (80.00 fL) is **low** compared to the normal range (81-101 fL).\n3. **Possible reasons**: A low MCV value can be caused by various factors, such as iron deficiency, vitamin deficiency, or other conditions that affect red blood cell production.\n4. **Questions to ask your doctor**: \n   - What could be causing my low MCV value?\n   - Do I need any additional tests to determine the cause?\n   - How will this result affect my treatment or care plan?"
+    },
+    {
+        "test_name": "MCH",
+        "value": "30.00",
+        "unit": "pg",
+        "reference_range": "27 - 32",
+        "flag": "Normal",
+        "explanation": "This value is within the provided reference range."
+    },
+    {
+        "test_name": "MCHC",
+        "value": "37.50",
+        "unit": "g/dL",
+        "reference_range": "31.5 - 34.5",
+        "flag": "High",
+        "explanation": "**MCHC Test Result Explanation**\n\n1. **What it measures**: MCHC (Mean Corpuscular Hemoglobin Concentration) measures the average amount of hemoglobin in red blood cells.\n2. **Value status**: Your MCHC value (37.50 g/dL) is **high**, above the normal range of 31.5 - 34.5 g/dL.\n3. **Possible reasons**: A high MCHC may be due to various factors, such as changes in red blood cell size or hemoglobin levels, but it's not specific to any one condition.\n4. **Questions to ask your doctor**:\n\t* What could be causing my high MCHC level?\n\t* How might this result relate to my overall health?\n\t* What additional tests or exams might be needed to understand this result?\n\t* How will this result impact my treatment or care plan?"
+    },
+    {
+        "test_name": "Hct",
+        "value": "40",
+        "unit": "%",
+        "reference_range": "40 - 50",
+        "flag": "Normal",
+        "explanation": "This value is within the provided reference range."
+    },
+    {
+        "test_name": "RDW-CV",
+        "value": "12",
+        "unit": "",
+        "reference_range": "11.6 - 14.0",
+        "flag": "Normal",
+        "explanation": "This value is within the provided reference range."
+    },
+    {
+        "test_name": "RDW-SD",
+        "value": "40",
+        "unit": "fL",
+        "reference_range": "39 - 46",
+        "flag": "Normal",
+        "explanation": "This value is within the provided reference range."
+    },
+    {
+        "test_name": "Platelet Count",
+        "value": "300000",
+        "unit": "/cumm",
+        "reference_range": "150000 - 410000",
+        "flag": "Normal",
+        "explanation": "This value is within the provided reference range."
+    },
+    {
+        "test_name": "PCT",
+        "value": "35",
+        "unit": "",
+        "reference_range": "",
+        "flag": "Unknown",
+        "explanation": "**PCT Test Result Explanation**\n\n1. **What it measures**: The PCT (Procalcitonin) test measures a protein in the blood that can indicate the presence of a bacterial infection or inflammation.\n2. **Value status**: The value of 35 is considered high, as normal ranges are typically very low (often <0.25).\n3. **Possible reasons**: A high PCT level can be due to a bacterial infection, sepsis, or other inflammatory conditions. It can also be elevated in cases of trauma, surgery, or other medical conditions.\n4. **Questions to ask your doctor**:\n* What could be causing my high PCT level?\n* Do I need further testing or treatment?\n* How will this result affect my care plan?\n* What are the next steps in my diagnosis and treatment?"
+    },
+    {
+        "test_name": "MPV",
+        "value": "8",
+        "unit": "fL",
+        "reference_range": "7.5 - 11.5",
+        "flag": "Normal",
+        "explanation": "This value is within the provided reference range."
+    },
+    {
+        "test_name": "PDW",
+        "value": "9",
+        "unit": "",
+        "reference_range": "",
+        "flag": "Unknown",
+        "explanation": "**PDW Test Result Explanation**\n\n1. **What it measures**: The PDW (Platelet Distribution Width) test measures the variation in size of platelets in your blood.\n2. **Value status**: The value of 9 is lower than the typical reference range (usually around 11-15), so it's considered **low**.\n3. **Possible general reasons**: A low PDW value can be seen in conditions where there's a uniformity in platelet size, but it's not specific to any particular condition. It may be related to platelet production or destruction.\n4. **Questions to ask your doctor**:\n* What could be causing my low PDW value?\n* How does this result relate to my overall health?\n* Are there any additional tests needed to understand this result?\n* How will this result impact my treatment or care plan?"
+    }
+]
