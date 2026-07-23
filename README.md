@@ -166,6 +166,6 @@ MIT License
 
 ## 👨‍💻 Author
 
-Developed by **Kishore S**
-Computer Science Engineering Student
+Developed by **Kishore S**<br>
+Computer Science Engineering Student<br>
 AI & Full-Stack Developer
