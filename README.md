@@ -1,95 +1,171 @@
-# 🩺 MEDOR - Medical Report Decoder
+# 🩺 MEDOR — Medical Report Decoder
 
-## 📌 Overview
-
-MEDOR is an AI-powered Medical Report Decoder that helps users understand laboratory reports in simple English.
-
-Users can upload a PDF or scanned laboratory report and receive:
-
-- Overall health summary
-- Detection of abnormal values
-- Plain-English explanations
-- Questions to discuss with a doctor
-- Medical disclaimer
-
----
+An AI-powered application that reads medical lab reports and explains them in plain, non-medical language — flagging abnormal values, generating a doctor-ready summary, and suggesting questions to ask your healthcare provider.
 
 ## ✨ Features
 
-- 📄 Digital PDF Extraction (PyMuPDF)
-- 🖼 OCR Support for Scanned Reports (Tesseract OCR)
-- 🤖 AI Medical Report Parsing (Groq Llama 3.3 70B)
-- 📊 Automatic Range Analysis
-- 🩺 Overall Health Summary
-- 💬 Plain-English Medical Explanations
-- 🌐 Gradio Web Interface
+### 📸 Screenshots
 
----
+**Home Page**
+![MEDOR Home](screenshots/ui_home.png)
 
-## 🏗 Project Architecture
+**Analysis Result**
+![Analysis Result](screenshots/analysis_result.png)
 
-Medical Report
-      │
-      ▼
-Text Extraction
-      │
-      ▼
-AI Parsing
-      │
-      ▼
-Range Analysis
-      │
-      ▼
-Medical Explanation
-      │
-      ▼
-Overall Summary
-      │
-      ▼
-Gradio Web Application
-
----
-
-## 📁 Project Structure
-
-MEDOR/
-│
-├── app.py
-├── medor/
-├── sample_reports/
-├── outputs/
-├── screenshots/
-├── README.md
-├── requirements.txt
-└── .gitignore
-
----
+- 📄 Upload a lab report (PDF)
+- 🧪 Automatically identify test values (Hemoglobin, WBC, Glucose, Cholesterol, etc.)
+- 📊 Compare values against normal reference ranges
+- ⚠️ Abnormal-first results view, so the important findings surface immediately
+- 🤖 Plain-English explanations generated via LLM
+- 📋 Overall health summary in a few sentences
+- 🩺 Suggested questions to ask your doctor
+- ⚠️ Clear medical disclaimer on every result
 
 ## 🛠 Tech Stack
 
+**App**
 - Python
-- Google Colab
 - Gradio
-- Groq API
-- Llama 3.3 70B
-- PyMuPDF
-- pdfplumber
-- pytesseract
 
----
+**AI**
+- Groq API (Llama 3.3 70B)
 
-## ⚠ Disclaimer
+**Parsing & Data**
+- PyMuPDF (digital PDF text extraction)
 
-This project is for educational purposes only.
-It does not provide medical diagnosis or treatment advice.
+**Tools**
+- Git
+- GitHub
+- VS Code
 
-Always consult a qualified healthcare professional.
+## 🏗 Architecture
 
----
+```
+User
+  │
+  ▼
+Gradio Web App
+  │
+  ├── Upload Report (PDF)
+  │
+  ▼
+Text Extraction (PyMuPDF)
+  │
+  ▼
+Structured Test Extraction (Groq LLM → JSON)
+  │
+  ▼
+Compare Against Normal Ranges
+  │
+  ▼
+Abnormal-First Sorting
+  │
+  ▼
+LLM Explanation + Summary + Doctor Questions
+  │
+  ▼
+Results Displayed in Gradio UI
+```
+
+## 📁 Folder Structure
+
+```
+MEDOR
+│
+├── medor
+│   ├── app.py          # Gradio app entry point
+│   ├── extract.py      # PDF text extraction
+│   ├── parser.py       # Structured test-value extraction (Groq)
+│   ├── ranges.py       # Normal reference range lookups
+│   ├── explain.py      # Plain-English explanations + doctor questions
+│   ├── summary.py      # Overall health summary generation
+│   └── utils.py        # Shared helper functions
+│
+├── outputs
+│   └── explained_report.json
+│
+├── sample_reports
+│   └── digital
+│
+├── screenshots
+│   ├── ui_home.png
+│   └── analysis_result.png
+│
+├── requirements.txt
+├── LICENSE
+└── README.md
+```
+
+## 🚀 Installation
+
+**Clone Repository**
+```bash
+git clone https://github.com/Kishore2K04/MEDOR.git
+cd MEDOR
+```
+
+**Set Up Environment**
+```bash
+python -m venv .venv
+.venv\Scripts\activate      # Windows
+# source .venv/bin/activate  # macOS/Linux
+
+pip install -r requirements.txt
+```
+
+**Add Your Groq API Key**
+
+Create a `.env` file in the project root:
+```
+GROQ_API_KEY=your_key_here
+```
+
+**Run the App**
+```bash
+python medor/app.py
+```
+
+## 📖 Usage
+
+1. Launch the app and open the Gradio link in your browser.
+2. Upload a digital (text-based) PDF lab report.
+3. MEDOR extracts test values automatically.
+4. Abnormal values are flagged and shown first.
+5. Read the plain-English explanation and overall summary.
+6. Review the suggested questions to ask your doctor.
+
+## 📌 Version 1 Features
+
+- PDF Upload
+- Structured Test Extraction
+- Range Comparison & Flagging
+- Abnormal-First Display
+- LLM-Generated Explanations
+- Overall Health Summary
+- Doctor Questions
+
+## 🚧 Current Limitations
+
+- Only supports digital (text-based) PDFs — scanned/photographed reports not yet supported
+- Reference ranges default to general adult values when a report doesn't print its own range
+- Not a diagnostic tool — general education only
+- Single-report analysis (no history tracking yet)
+
+## 🚀 Roadmap (Version 2)
+
+- OCR support for scanned reports and photos (pytesseract)
+- OCR confidence scoring
+- Lifestyle and diet suggestions
+- Small biomedical NER model as an extraction cross-check
+- Session history / saved reports
+- Deployment on Hugging Face Spaces or Streamlit Cloud
+
+## 📄 License
+
+MIT License
 
 ## 👨‍💻 Author
 
-Kishore S
-=======
-# MEDOR
-AI-powered Medical Report Decoder that converts complex lab reports into simple, patient-friendly explanations using OCR, LLMs, and rule-based medical intelligence.
+Developed by **Kishore S**
+Computer Science Engineering Student
+AI & Full-Stack Developer
